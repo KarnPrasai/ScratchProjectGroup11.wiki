@@ -6,7 +6,7 @@
    ### Main Menu
    * Press `Spacebar` to enter the game
 
-   ### Your Dorm
+   ### Your's Dorm
    * This is the scene that will tell you how to control your character
 
    ### First Stage : Frenzy roadway.
@@ -32,9 +32,6 @@
    * Good Ending : You reach to the professor and got an A grade.
 
    * Bad Ending : You cannot make it, So you a F grade.
-
-
-
 
 
 # _Character Control_
