@@ -5,4 +5,6 @@
 # A or F (Scratch Version)
 
 ## _Character Movement_
-Basic Movement : press `W A S D` to move around the map
+Basic Movement : Press `W A S D` to move around the map
+Attack Movement : * Press `Spacebar` to do a melee attack.
+* Press `E` to do a range attack. (Each range attack will reduce 5 mana).
