@@ -26,10 +26,12 @@
    ### Professor's office
    * Run toward to the desk to send your homework.
 
-### Endings
-There are two types of ending of this game.
-* Good Ending : You reach to the professor and got an A grade.
-* Bad Ending : You cannot make it, So you a F grade.
+   ### Endings
+   There are two types of ending of this game.
+
+   * Good Ending : You reach to the professor and got an A grade.
+
+   * Bad Ending : You cannot make it, So you a F grade.
 
 
 
