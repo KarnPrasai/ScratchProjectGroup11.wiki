@@ -4,7 +4,9 @@
 
 # A or F (Scratch Version)
 
-* Character Movement
+* _Character Movement_
+
+***
 `W
 A
 S
