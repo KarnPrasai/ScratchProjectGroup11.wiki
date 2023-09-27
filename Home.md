@@ -16,3 +16,7 @@
 
 ## _**Developers team**_ 👥🖥️ 
 * These are people who made this game for you guys.
+   * PUNNATAT NGIRNNGAM - Project Manager & Game Designer & Graphic Designer & Tester
+   * KARN PRASAI - Programmer & Tester
+   * CHANACHAI CHAMNANMO  - Tester & Game Designer
+
