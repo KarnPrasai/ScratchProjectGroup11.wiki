@@ -27,7 +27,7 @@
    * Run toward to the desk to send your homework.
 
    ### Endings
-   There are two types of ending of this game.
+   **_There are two types of ending of this game._**
 
    * Good Ending : You reach to the professor and got an A grade.
 
