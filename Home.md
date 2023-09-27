@@ -11,3 +11,6 @@
 1. Scratch Versions (Original) 🐈 : [A or F](https://scratch.mit.edu/projects/892160892)
 
 2. Machine Learning Version 🤖 : [[]]
+
+## Developers team
+* These are people who made this game for you guys.
