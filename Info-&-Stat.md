@@ -2,53 +2,53 @@
 * All Character & Mobs in this game
 ## Main Character
 * Character that player will control.
-### Stats
-* Health : 100
-* Mana : 100
-### Weapon's
-* Super T-Slide 
+   ### Stats
+   * Health : 100
+   * Mana : 100
+   ### Weapon's
+   * Super T-Slide 
    - Swing it around to make a Melee attack
    - Deal 20 DMG to enemy per hit
-* iPad pro M0
+   * iPad pro M0
    - Throw to the enemy to make a Ranged attack
    - Deal 30 DMG to enemy per hit
    - Reduce 5 MANA per used
-## Doggy
-* Many cutie(?) doggy that will chase you in Stage 2.
-* They can drop some items which has 75% to drop.
-### Stats
-- Health : 60
-- Damage : Deal 20 DMG to player per hit.
-## A Friend
-* Final boss of the game
-### Stats
-- Health : 250
-- Damage : Deal 30 DMG to player per hit
-### Boss's Weapon
-* Unbreakable Whiskey Bottle
-- Boss will throw this toward to player
-- Deal 10 DMG to player per hit.
-### Boss's Skills
-* Bottle Burst - The Boss will throw 4 bottles to the player instantly.
-* Storm of Bottle - The Boss will randomly throw the bottle to any direction in the map
+   ## Doggy
+   * Many cutie(?) doggy that will chase you in Stage 2.
+   * They can drop some items which has 75% to drop.
+   ### Stats
+   - Health : 60
+   - Damage : Deal 20 DMG to player per hit.
+   ## A Friend
+   * Final boss of the game
+   ### Stats
+   - Health : 250
+   - Damage : Deal 30 DMG to player per hit
+   ### Boss's Weapon
+   * Unbreakable Whiskey Bottle
+   - Boss will throw this toward to player
+   - Deal 10 DMG to player per hit.
+   ### Boss's Skills
+   * Bottle Burst - The Boss will throw 4 bottles to the player instantly.
+   * Storm of Bottle - The Boss will randomly throw the bottle to any direction in the map
 # Traps
-## Cars
-* They will spawned randomly in the first stage
-* Deal 20 DMG to player per hit.
-* They cannot get hit from your attack.
-## Mud pond
-* They will spawned in the 2nd stage
-* It won't make DMG to player BUT it can slow your speed 25% less
+   ## Cars
+   * They will spawned randomly in the first stage
+   * Deal 20 DMG to player per hit.
+   * They cannot get hit from your attack.
+   ## Mud pond
+   * They will spawned in the 2nd stage.
+   * It won't make DMG to player BUT it can slow your speed 25% less
 # Item
 * All item that you will find in the game
 * You can pick them up to get some good things.
-## Bandages
-Even it look likes a toilet paper..
-* Heal 20 Health to player.
-* Spawn randomly in Stage 1 and 3
-* Can be dropped from Doggy.
-## Energy Drinks
-Even it look likes a battery..
-* Heal 20 MANA to player.
-* Spawn randomly in Stage 3
-* Can be dropped from Doggy.
+   ## Bandages
+   Even it look likes a toilet paper..
+   * Heal 20 Health to player.
+   * Spawn randomly in Stage 1 and 3
+   * Can be dropped from Doggy.
+   ## Energy Drinks
+   Even it look likes a battery..
+   * Heal 20 MANA to player.
+   * Spawn randomly in Stage 3
+   * Can be dropped from Doggy.
