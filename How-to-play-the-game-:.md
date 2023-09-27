@@ -10,6 +10,7 @@ Basic Movement :
 * Press `W A S D` to move around the map
 
 Attack Movement : 
+* Use the `Mouse Cursor` to aim where are you going to make the attack.
 * Press `Spacebar` to do a melee attack.
 * Press `E` to do a range attack. (Each range attack will reduce 5 mana).
 
@@ -23,3 +24,6 @@ _**!!Caution!!**_
 
 Basic Movement : 
 * You have to point toward your hand in to the right direction to control the character movement
+
+Attack Movement : 
+* It will aim & attack automatically, So you don't have to aim with your mouse or press any key.
