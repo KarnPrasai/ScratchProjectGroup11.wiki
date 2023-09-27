@@ -6,7 +6,7 @@
 
 * ( A or F is a Action Causal game, Which make you as a university student in Chiang Mai University that have to send your homework to the professor. Along the path, You will get caught in many action. Like many cars that are ready to rush into you anytime, Some cutie doggy that always rush and bite you and The Best Friend who will take you out of the way. You have to take this homework to professor because the score of it is high enough to make you get an A grade. 💯 🅰️  )
 
-## Game Links 🎮 
+## Game Links / Files 🎮 
 
 1. Scratch Versions (Original) 🐈 : [A or F](https://scratch.mit.edu/projects/892160892)
 
