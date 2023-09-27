@@ -7,12 +7,12 @@
    * Mana : 100
    ### Weapon's
    * Super T-Slide 
-   - Swing it around to make a Melee attack
-   - Deal 20 DMG to enemy per hit
+      - Swing it around to make a Melee attack
+      - Deal 20 DMG to enemy per hit
    * iPad pro M0
-   - Throw to the enemy to make a Ranged attack
-   - Deal 30 DMG to enemy per hit
-   - Reduce 5 MANA per used
+      - Throw to the enemy to make a Ranged attack
+      - Deal 30 DMG to enemy per hit
+      - Reduce 5 MANA per used
    ## Doggy
    * Many cutie(?) doggy that will chase you in Stage 2.
    * They can drop some items which has 75% to drop.
