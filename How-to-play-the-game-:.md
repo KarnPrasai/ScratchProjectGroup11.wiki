@@ -17,9 +17,9 @@ Attack Movement :
 
 _**!!Caution!!**_
 
-* _** Webcam or Camera device is required for this version**_
+* _**Webcam or Camera device is required for this version**_
 
-* _** Recommend to play with the white background to make the script performance better**_
+* _**Recommend to play with the white background to make the script performance better**_
 
 Basic Movement : 
 * You have to point toward your hand in to the right direction to control the character movement
