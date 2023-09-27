@@ -39,7 +39,7 @@
 ## Mud pond
 * They will spawned in the 2nd stage
 * It won't make DMG to player BUT it can slow your speed 25% less
-#Item
+# Item
 * All item that you will find in the game
 * You can pick them up to get some good things.
 ## Bandages
