@@ -5,7 +5,8 @@
 # A or F (Scratch Version)
 
 ## _Character Movement_
-Basic Movement : Press `W A S D` to move around the map
+Basic Movement : 
+* Press `W A S D` to move around the map
 
 Attack Movement : 
 * Press `Spacebar` to do a melee attack.
