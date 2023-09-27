@@ -38,7 +38,7 @@
 
 * This game is not that hard to play if you could control the character movement nicely.
 
-* **_We have two version of the game, So I'll tell them both version._**
+* **_We have two version of the game, So I'll tell both version._**
 
 ## A or F (Scratch Version)
 
