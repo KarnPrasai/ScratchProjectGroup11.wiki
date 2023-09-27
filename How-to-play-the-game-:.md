@@ -15,7 +15,7 @@ Attack Movement :
 
 ## A or F (Machine Learning Version)
 
-    _**!!Caution!!**_
+_**!!Caution!!**_
 
 * _** Webcam or Camera device is required for this version**_
 
