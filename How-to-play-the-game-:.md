@@ -3,7 +3,7 @@
 ## Stage
 * This is all stage or scene you that you will find in the game
 
-### Main Menu
+   ### Main Menu
 * Press `Spacebar` to enter the game
 
 ### Your Dorm
