@@ -13,13 +13,13 @@
       *  Throw to the enemy to make a Ranged attack
       *  Deal 30 DMG to enemy per hit
       *  Reduce 5 MANA per used
-   ## Doggy
+## Doggy
    * Many cutie(?) doggy that will chase you in Stage 2.
    * They can drop some items which has 75% to drop.
    ### Stats
    - Health : 60
    - Damage : Deal 20 DMG to player per hit.
-   ## A Friend
+## A Friend
    * Final boss of the game
    ### Stats
    - Health : 250
