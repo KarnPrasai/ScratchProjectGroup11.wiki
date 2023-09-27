@@ -1,1 +1,0 @@
-# These are people who made this game
