@@ -4,10 +4,5 @@
 
 # A or F (Scratch Version)
 
-* _Character Movement_
-
-***
-`W
-A
-S
-D`
+## Character Movement
+> Basic Movement : press `WASD` to move around the map
