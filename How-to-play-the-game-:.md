@@ -1,32 +1,32 @@
-# Objective
+# _**Objective**_
 * **You have to fight and survive until you reached the last stage of the game.**
-## Stage
+## _**Stage**_
 * This is all stage or scene you that you will find in the game
 
-   ### Main Menu
+   ### _Main Menu_
    * Press `Spacebar` to enter the game
 
-   ### Your's Dorm
+   ### _Your Dorm_
    * This is the scene that will tell you how to control your character
 
-   ### First Stage : Frenzy roadway.
+   ### _First Stage : Frenzy roadway._
    * You have to dodge the car that is coming to hit you.
    * Survive in this stage for 15 seconds to clear this stage.
    * _**!!You don't have to attack the car. Save your MANA for the next stage!!**_
 
-   ### Second Stage : Cutie(?) doggy.
+   ### _Second Stage : Cutie(?) doggy._
    * You have to fight to those doggo that are rushing to bite you to make them get away
    * Attack & survive from 5 dogs to clear this stage.
    * These dogs can drop some items which could help you to play this game easier.
 
-   ### Third Stage : Hello my "Friend".
+   ### _Third Stage : Hello my "Friend"._
    * This is the final stage for the game(Boss Fight).
    * You must defeat him to clear the stage.
 
-   ### Professor's office
+   ### _Professor's office_
    * Run toward to the desk to send your homework.
 
-   ### Endings
+   ### _Endings_
    **_There are two types of ending of this game._**
 
    * Good Ending : You reach to the professor and got an A grade.
