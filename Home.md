@@ -6,6 +6,6 @@
 
 ## Game Links 🎮 
 
-Scratch Versions : [A or F](https://scratch.mit.edu/projects/892160892)
+Scratch Versions : [A or F](https://scratch.mit.edu/projects/892160892) 🐈 
 
-Scratch + Machine Learning : [[]]
+Machine Learning : [[]]
