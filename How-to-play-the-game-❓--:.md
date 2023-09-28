@@ -17,12 +17,14 @@
    * You have to dodge the car that is coming to hit you.
    * Survive in this stage for 15 seconds to clear this stage.
    * _**!!You don't have to attack the car. Save your MANA for the next stage!!**_
+
 ![งานศิลปะที่ไม่มีชื่อ 1](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/ce164923-e466-4879-8005-4f1acddab720)
 
    ### _Second Stage : Cutie(?) doggy._ 🐶 
    * You have to fight to those doggo that are rushing to bite you to make them get away
    * Attack & survive from 5 dogs to clear this stage.
    * These dogs can drop some items which could help you to play this game easier.
+
 ![งานศิลปะที่ไม่มีชื่อ](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/f7b79945-1650-4ac6-8641-8eae9af2e33d)
 
    ### _Third Stage : Hello my "Friend"._ 😄🍺 
@@ -32,6 +34,7 @@
 
    ### _Professor's office_ 🧑‍🏫 
    * Run toward to the desk to send your homework.
+
 ![20230909_141736597_iOS](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/9f9e80ef-ee69-4249-a63c-32eb66704480)
 
    ### _Endings_ 🔚 
