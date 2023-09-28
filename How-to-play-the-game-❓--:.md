@@ -4,10 +4,14 @@
 * This is all stage or scene you that you will find in the game
 
    ### _Main Menu_ 📘 
-   * Press `Spacebar` to enter the game
+   
+![20230829_154435414_iOS](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/d6b6ddcd-e503-47aa-8d8d-e9083756ee27)
+* Press `Spacebar` to enter the game
 
    ### _Your Dorm_ 🛌 
-   * This is the scene that will tell you how to control your character
+   * This is the scene that will te
+![20230909_145206878_iOS](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/eadae5a6-5fa4-4edf-9f0d-e1f15534c6fa)
+ll you how to control your character
 
    ### _First Stage : Frenzy roadway._ 🚗 
    * You have to dodge the car that is coming to hit you.
