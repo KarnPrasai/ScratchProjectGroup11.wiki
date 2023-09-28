@@ -1,6 +1,9 @@
 # Character & Mobs
 * All Character & Mobs in this game
 ## Main Character
+
+![20230831_065623654_iOS](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/8807d6dd-6ec8-48c6-abf9-c9c9656268af)
+
 * Character that player will control.
    ### Stats
    * Health : 100
@@ -14,12 +17,18 @@
       *  Deal 30 DMG to enemy per hit
       *  Reduce 5 MANA per used
 ## Doggy
+
+![20230910_170632124_iOS](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/4d19ddca-77f5-4470-97d2-7d84bb9a70d6)
+
 * Many cutie(?) doggy that will chase you in Stage 2.
 * They can drop some items which has 75% to drop.
    ### Stats
    - Health : 60
    - Damage : Deal 20 DMG to player per hit.
 ## A Friend
+
+![20230909_173808946_iOS](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/e128f327-2213-40a0-9c9b-1f793c8e186a)
+
 * Final boss of the game
    ### Stats
    - Health : 250
