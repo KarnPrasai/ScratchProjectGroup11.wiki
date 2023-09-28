@@ -1,6 +1,6 @@
 # Welcome to the Project : A or F?!
 
-![MainMenu](https://o365cmu-my.sharepoint.com/:i:/g/personal/punnatat_ng_cmu_ac_th/ES-Qh9iwDqdPuEVafApgK8MBVp0HTTxSoZvssixOirdY7A?e=m1ogJ5)
+![20230829_154435414_iOS](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/d6b6ddcd-e503-47aa-8d8d-e9083756ee27)
 
 ## _**About the Game / Storylines**_ 📄 
 
