@@ -42,6 +42,9 @@
    * Storm of Bottle - The Boss will randomly throw the bottle to any direction in the map
 # Traps
    ## Cars
+
+![20230906_092452539_iOS](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/1af91177-1d16-43a0-a741-d12d4840039f)
+
    * They will spawned randomly in the first stage
    * Deal 20 DMG to player per hit.
    * They cannot get hit from your attack.
@@ -52,11 +55,17 @@
 * All item that you will find in the game
 * You can pick them up to get some good things.
    ## Bandages
+
+![20230905_160421432_iOS](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/ae679642-4686-43ce-ae14-bfdd24767278)
+
    Even it look likes a toilet paper..
    * Heal 20 Health to player.
    * Spawn randomly in Stage 1 and 3
    * Can be dropped from Doggy.
    ## Energy Drinks
+
+![20230905_162506513_iOS](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/a6261e0d-b032-4365-b948-f320fb6050ea)
+
    Even it look likes a battery..
    * Heal 20 MANA to player.
    * Spawn randomly in Stage 3
