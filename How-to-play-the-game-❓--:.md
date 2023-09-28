@@ -5,8 +5,9 @@
 
    ### _Main Menu_ 📘 
    
-![20230829_154435414_iOS](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/d6b6ddcd-e503-47aa-8d8d-e9083756ee27)
 * Press `Spacebar` to enter the game
+
+![20230829_154435414_iOS](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/d6b6ddcd-e503-47aa-8d8d-e9083756ee27)
 
    ### _Your Dorm_ 🛌 
    * This is the scene that will tell you how to control your character
