@@ -15,14 +15,14 @@
 ![20230909_145206878_iOS](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/eadae5a6-5fa4-4edf-9f0d-e1f15534c6fa)
 
    ### _First Stage : Frenzy roadway._ 🚗 
-   * You have to dodge the car that is coming to hit you.
+   * You have to dodge the [car](https://github.com/KarnPrasai/ScratchProjectGroup11/wiki/Info-&-Stat#cars) that is coming to hit you.
    * Survive in this stage for 15 seconds to clear this stage.
    * _**!!You don't have to attack the car. Save your MANA for the next stage!!**_
 
 ![งานศิลปะที่ไม่มีชื่อ 1](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/ce164923-e466-4879-8005-4f1acddab720)
 
    ### _Second Stage : Cutie(?) doggy._ 🐶 
-   * You have to fight to those doggo that are rushing to bite you to make them get away
+   * You have to fight to those [doggy](https://github.com/KarnPrasai/ScratchProjectGroup11/wiki/Info-&-Stat#doggy) that are rushing to bite you to make them get away
    * Attack & survive from 5 dogs to clear this stage.
    * These dogs can drop some items which could help you to play this game easier.
 
