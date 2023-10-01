@@ -39,7 +39,7 @@
 ![20230909_141736597_iOS](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/9f9e80ef-ee69-4249-a63c-32eb66704480)
 
    ### _Endings_ 🔚 
-   **_There are two types of ending of this game._**
+   **_There are two types of ending in this game._**
 
    * Good Ending :: You reach to the professor and got an A grade.
 
