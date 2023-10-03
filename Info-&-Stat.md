@@ -20,7 +20,7 @@
 
 ![20230910_170632124_iOS](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/4d19ddca-77f5-4470-97d2-7d84bb9a70d6)
 
-* Many cutie(?) doggy that will chase you in Stage 2.
+* Many cutie(?) doggy that will chase you in [Stage 2](https://github.com/KarnPrasai/ScratchProjectGroup11/wiki/How-to-play-the-game-%E2%9D%93--:#second-stage--cutie-doggy-).
 * They can drop some items which has 75% to drop.
    ### Stats
    - Health : 60
@@ -33,6 +33,7 @@
 ![20230909_173808946_iOS](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/e128f327-2213-40a0-9c9b-1f793c8e186a)
 
 * Final boss of the game
+* Appeared on [last stage](https://github.com/KarnPrasai/ScratchProjectGroup11/wiki/How-to-play-the-game-%E2%9D%93--:#second-stage--cutie-doggy-).
    ### Stats
    - Health : 250
    - Damage : Deal 20 DMG to player per hit
@@ -51,7 +52,7 @@
 
 ![20230906_092452539_iOS](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/1af91177-1d16-43a0-a741-d12d4840039f)
 
-   * They will spawned randomly in the first stage
+   * They will spawned randomly in the [first stage](https://github.com/KarnPrasai/ScratchProjectGroup11/wiki/How-to-play-the-game-%E2%9D%93--:#first-stage--frenzy-roadway-).
    * Deal 20 DMG to player per hit.
    * They cannot get hit from your attack.
    ## Mud pond
