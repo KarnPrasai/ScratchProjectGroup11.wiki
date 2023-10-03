@@ -48,10 +48,10 @@
    - Damage : Deal 15 DMG to player per hit.
    ### Boss's Weapon
    * Unbreakable Whiskey Bottle
-   - Boss will throw this toward to player
+   - Boss will throw this toward at player.
    - Deal 10 DMG to player per hit. (Deal 5 DMG to player per hit.)
    ### Boss's Skills
-   * Bottle Burst - The Boss will throw 4 bottles to the player instantly.
+   * Bottle Burst - The Boss will throw four bottles to the player suddenly.
    * Storm of Bottle - The Boss will randomly throw the bottle to any direction in the map
 # Traps
    ## Cars
