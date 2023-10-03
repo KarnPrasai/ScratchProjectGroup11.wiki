@@ -46,13 +46,13 @@
    * Bad Ending : You cannot make it, So you a F grade.
 
 
-# _Character Control_
+# _Character Control_ 🎮 
 
 * This game is not that hard to play if you could control the character movement nicely.
 
 * **_We have two version of the game, So I'll tell both version._**
 
-   ## A or F (Scratch Version)
+   ## A or F (Scratch Version) 🐈 
 
    Basic Movement : 
    * Press `W A S D` to move around the map
@@ -62,7 +62,7 @@
    * Press `Spacebar` to do a melee attack.
    * Press `E` to do a range attack. (Each range attack will reduce 5 mana).
 
-   ## A or F (Machine Learning Version)
+   ## A or F (Machine Learning Version) 🤖 
 
    _**!!Caution!!**_
 
