@@ -56,7 +56,7 @@
 # Traps
    ## Cars
 
-![car resize](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/713ca29f-bf0d-4fa3-90a0-41488dce3f87)
+  ![car resize](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/713ca29f-bf0d-4fa3-90a0-41488dce3f87)
 
    * They will spawned randomly in the [first stage](https://github.com/KarnPrasai/ScratchProjectGroup11/wiki/How-to-play-the-game-%E2%9D%93--:#first-stage--frenzy-roadway-).
    * Deal 20 DMG to player per hit.
