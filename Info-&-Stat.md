@@ -65,7 +65,7 @@
 
 ![resizeeee](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/18879146-b2a9-468d-a521-3903af771f08)
 
-   * They will spawned in the 2nd stage.
+   * They will spawned in the [2nd stage](https://github.com/KarnPrasai/ScratchProjectGroup11/wiki/How-to-play-the-game-%E2%9D%93--:#second-stage--cutie-doggy-).
    * It won't make DMG to player BUT it can slow your speed 25% less
 # Item
 * All item that you will find in the game
