@@ -2,7 +2,7 @@
 * All Character & Mobs in this game
 ## Main Character
 
-![20230831_065623654_iOS](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/8807d6dd-6ec8-48c6-abf9-c9c9656268af)
+![resize](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/6cb47866-3a1c-4781-9b43-126e3cc0ab18)
 
 * Character that player will control.
    ### Stats
