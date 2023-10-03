@@ -69,6 +69,9 @@
    * _**Webcam or Camera device is required for this version**_
 
    * _**Recommend to play with the white background to make the script performance better**_
+    
+   ![Example](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141807138/4f5d10aa-eb7f-418d-942f-c5e7101acc90)
+
 
    Basic Movement : 
    * You have to point toward your hand in the right direction to control the character's movement
