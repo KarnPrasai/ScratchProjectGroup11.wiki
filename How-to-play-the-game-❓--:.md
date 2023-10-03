@@ -24,11 +24,11 @@
    ### _Second Stage : Cutie(?) doggy._ 🐶 
    * You have to fight those [doggy](https://github.com/KarnPrasai/ScratchProjectGroup11/wiki/Info-&-Stat#doggy) that are rushing to bite you to make them get away
    * Attack & survive from 5 dogs to clear this stage.
-   * These dogs can drop some items which could help you to play this game more easily.
+   * These dogs can drop some items ,which can help you to play this game more easily.
 
 ![งานศิลปะที่ไม่มีชื่อ](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/f7b79945-1650-4ac6-8641-8eae9af2e33d)
 
-   ### _Third Stage: Hello my "Friend"._ 😄🍺 
+   ### _Third Stage: Hello! my "Friend" ._ 😄🍺 
    * This is the final stage for the game([Boss Fight](https://github.com/KarnPrasai/ScratchProjectGroup11/wiki/Info-&-Stat#a-friend)).
    * You must defeat him to clear the stage.
 ![20230905_031017913_iOS](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/ac43a2f5-06fb-4e7c-a0fa-d605d8071e2b)
@@ -41,14 +41,14 @@
    ### _Endings_ 🔚 
    **_There are two types of endings in this game._**
 
-   * Good Ending:: You reach out to the professor and get an A grade.
+   * Good Ending: You reach out to the professor and get an A grade.
 
-   * Bad Ending: You cannot make it, So you a F grade.
+   * Bad Ending: You cannot make it, So you get a F grade.
 
 
 # _Character Control_ 🎮 
 
-* This game is not that hard to play if you can control the character's movement nicely.
+* This game is not that much hard to play if you can control the character's movement nicely.
 
 * **_We have two versions of the game, So I'll tell you both versions._**
 
@@ -58,9 +58,9 @@
    * Press `W A S D` to move around the map
 
    Attack Movement : 
-   * Use the `Mouse Cursor` to aim where are you going to make the attack.
+   * Use the `Mouse Cursor` to aim where you will make the attack.
    * Press `Spacebar` to do a melee attack.
-   * Press `E` to do a range attack. (Each range attack will reduce 5 mana).
+   * Press `E` to do a range attack. (Each range attack will reduce five mana).
 
    ## A or F (Machine Learning Version) 🤖 
 
