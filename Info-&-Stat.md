@@ -11,17 +11,20 @@
    ### Weapon's
    * Super T-Slide 
 
-![20230905_164334280_iOS](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/8d7afff0-1179-4852-9003-8e8a1485bda5)
+![tt resize](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/db9ea591-c86f-4fb0-a1bf-692cd3050e9c)
 
       *  Swing it around to make a Melee attack
       *  Deal 20 DMG to enemy per hit
    * iPad pro M0
+
+![ipad resize](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/a020f3af-452f-46eb-b123-bd7f00949520)
+
       *  Throw to the enemy to make a Ranged attack
       *  Deal 30 DMG to enemy per hit
       *  Reduce 5 MANA per used (Reduce 2 MANA in Machine Learning version)
 ## Doggy
 
-![20230910_170632124_iOS](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/4d19ddca-77f5-4470-97d2-7d84bb9a70d6)
+![dog resize](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/75707c48-5417-44e4-be16-e4464666a89c)
 
 * Many cutie(?) doggy that will chase you in [Stage 2](https://github.com/KarnPrasai/ScratchProjectGroup11/wiki/How-to-play-the-game-%E2%9D%93--:#second-stage--cutie-doggy-).
 * They can drop some items which has 75% to drop.
@@ -33,7 +36,7 @@
    - Damage : Deal 10 DMG to player per hit.
 ## A Friend
 
-![20230909_173808946_iOS](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/e128f327-2213-40a0-9c9b-1f793c8e186a)
+![f resize](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/51c6ed51-7fa5-4455-b8ca-a11d9d039f26)
 
 * Final boss of the game
 * Appeared on [last stage](https://github.com/KarnPrasai/ScratchProjectGroup11/wiki/How-to-play-the-game-%E2%9D%93--:#third-stage--hello-my-friend-).
@@ -53,12 +56,15 @@
 # Traps
    ## Cars
 
-![20230906_092452539_iOS](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/1af91177-1d16-43a0-a741-d12d4840039f)
+![car resize](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/713ca29f-bf0d-4fa3-90a0-41488dce3f87)
 
    * They will spawned randomly in the [first stage](https://github.com/KarnPrasai/ScratchProjectGroup11/wiki/How-to-play-the-game-%E2%9D%93--:#first-stage--frenzy-roadway-).
    * Deal 20 DMG to player per hit.
    * They cannot get hit from your attack.
    ## Mud pond
+
+![resizeeee](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/18879146-b2a9-468d-a521-3903af771f08)
+
    * They will spawned in the 2nd stage.
    * It won't make DMG to player BUT it can slow your speed 25% less
 # Item
@@ -66,7 +72,7 @@
 * You can pick them up to get some good things.
    ## Bandages
 
-![20230905_160421432_iOS](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/ae679642-4686-43ce-ae14-bfdd24767278)
+![bandage resize](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/406cca08-d8fd-4482-aae1-93ea6462db74)
 
    Even it look likes a toilet paper..
    * Heal 20 Health to player.
@@ -74,7 +80,7 @@
    * Can be dropped from Doggy.
    ## Energy Drinks
 
-![20230905_162506513_iOS](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/a6261e0d-b032-4365-b948-f320fb6050ea)
+![energy drink resize](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/79824cd8-54c1-4933-b7cb-1f8f727dc7d4)
 
    Even it look likes a battery..
    * Heal 20 MANA to player.
