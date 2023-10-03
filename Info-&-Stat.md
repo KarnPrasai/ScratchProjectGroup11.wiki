@@ -10,6 +10,9 @@
    * Mana : 100
    ### Weapon's
    * Super T-Slide 
+
+![20230905_164334280_iOS](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/8d7afff0-1179-4852-9003-8e8a1485bda5)
+
       *  Swing it around to make a Melee attack
       *  Deal 20 DMG to enemy per hit
    * iPad pro M0
