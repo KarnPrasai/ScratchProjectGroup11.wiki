@@ -33,7 +33,7 @@
 ![20230909_173808946_iOS](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/e128f327-2213-40a0-9c9b-1f793c8e186a)
 
 * Final boss of the game
-* Appeared on [last stage](https://github.com/KarnPrasai/ScratchProjectGroup11/wiki/How-to-play-the-game-%E2%9D%93--:#second-stage--cutie-doggy-).
+* Appeared on [last stage](https://github.com/KarnPrasai/ScratchProjectGroup11/wiki/How-to-play-the-game-%E2%9D%93--:#third-stage--hello-my-friend-).
    ### Stats
    - Health : 250
    - Damage : Deal 20 DMG to player per hit
