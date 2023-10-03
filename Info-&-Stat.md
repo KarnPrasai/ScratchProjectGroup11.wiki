@@ -15,7 +15,7 @@
    * iPad pro M0
       *  Throw to the enemy to make a Ranged attack
       *  Deal 30 DMG to enemy per hit
-      *  Reduce 5 MANA per used
+      *  Reduce 5 MANA per used (Reduce 1 MANA in Machine Learning version)
 ## Doggy
 
 ![20230910_170632124_iOS](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/4d19ddca-77f5-4470-97d2-7d84bb9a70d6)
@@ -25,6 +25,9 @@
    ### Stats
    - Health : 60
    - Damage : Deal 20 DMG to player per hit.
+   ### Machine Learning ver.
+   - Health : 40
+   - Damage : Deal 10 DMG to player per hit.
 ## A Friend
 
 ![20230909_173808946_iOS](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141747348/e128f327-2213-40a0-9c9b-1f793c8e186a)
@@ -33,10 +36,13 @@
    ### Stats
    - Health : 250
    - Damage : Deal 30 DMG to player per hit
+    ### Machine Learning ver.
+   - Health : 200
+   - Damage : Deal 20 DMG to player per hit.
    ### Boss's Weapon
    * Unbreakable Whiskey Bottle
    - Boss will throw this toward to player
-   - Deal 10 DMG to player per hit.
+   - Deal 10 DMG to player per hit. (Deal 5 DMG to player per hit.)
    ### Boss's Skills
    * Bottle Burst - The Boss will throw 4 bottles to the player instantly.
    * Storm of Bottle - The Boss will randomly throw the bottle to any direction in the map
