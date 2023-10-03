@@ -75,9 +75,13 @@
 
    Basic Movement : 
    * You have to point toward your hand in the right direction to control the character's movement
+
       Go Up: ![Up](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141807138/89de98cd-f6ad-43ef-acc3-af9cb880bd12)
+
       Go Down: ![Down](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141807138/6bbb5b9c-f755-466b-9655-317584010bfc)
+
       Go Left: ![Left](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141807138/362be058-4db0-4425-800c-7ca3a3038a90)
+
       Go Right: ![Right](https://github.com/KarnPrasai/ScratchProjectGroup11/assets/141807138/6a71bce4-604c-4aae-bbb7-622f054fa9ce)
 
    Attack Movement : 
