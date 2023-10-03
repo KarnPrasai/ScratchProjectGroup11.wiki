@@ -76,7 +76,7 @@
 
    Even it look likes a toilet paper..
    * Heal 20 Health to player.
-   * Spawn randomly in Stage 1 and 3
+   * Spawn randomly in [Stage 1](https://github.com/KarnPrasai/ScratchProjectGroup11/wiki/How-to-play-the-game-%E2%9D%93--:#first-stage--frenzy-roadway-) and [Stage 3](https://github.com/KarnPrasai/ScratchProjectGroup11/wiki/How-to-play-the-game-%E2%9D%93--:#third-stage--hello-my-friend-).
    * Can be dropped from Doggy.
    ## Energy Drinks
 
@@ -84,5 +84,5 @@
 
    Even it look likes a battery..
    * Heal 20 MANA to player.
-   * Spawn randomly in Stage 3
+   * Spawn randomly in [Stage 3](https://github.com/KarnPrasai/ScratchProjectGroup11/wiki/How-to-play-the-game-%E2%9D%93--:#third-stage--hello-my-friend-)
    * Can be dropped from Doggy.
