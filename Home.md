@@ -13,7 +13,8 @@
 
 1. Scratch Versions (Original) 🐈 : [A or F](https://scratch.mit.edu/projects/892160892)
 
-2. Machine Learning Version 🤖 : Download this [file](https://o365cmumy.sharepoint.com/:f:/g/personal/karn_prasai_cmu_ac_th/EjSlcIoSF0FMilzWnK2oz0oBNoe3OergML0lEVJCfRvfiA?e=RFO6Nl) and open it on the [MIT AI Blocks](https://playground.raise.mit.edu/create/) to play this version.
+2. Machine Learning Version 🤖 : Download this 
+[file](https://o365cmu-my.sharepoint.com/:f:/g/personal/karn_prasai_cmu_ac_th/EjSlcIoSF0FMilzWnK2oz0oBNoe3OergML0lEVJCfRvfiA?e=PN4qSI) and open it on the [MIT AI Blocks](https://playground.raise.mit.edu/create/) to play this version.
 
 ## _**Developers team**_ 👥🖥️ 
 * These are people who made this game for you guys.
